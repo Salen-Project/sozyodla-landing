@@ -1,0 +1,86 @@
+/* App-specific styles */
+
+/* Ensure smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Mobile viewport fix */
+@supports (height: 100dvh) {
+  .min-h-screen {
+    min-height: 100dvh;
+  }
+}
+
+/* Better touch targets on mobile */
+@media (max-width: 640px) {
+  button,
+  a {
+    min-height: 44px;
+  }
+}
+
+/* Prevent text selection on interactive elements */
+button,
+[role="button"] {
+  user-select: none;
+}
+
+/* Improve font rendering */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+-visible {
+  outline: 3px solid rgba(200, 255, 46, 0.35);
+  outline-offset: 2px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .animate-float {
+    animation: none !important;
+  }
+  
+  .animate-sound-wave {
+    animation: none !important;
+  }
+}
+
+/* Image treatment for consistency */
+.image-cool-grade {
+  filter: saturate(0.75) contrast(1.1);
+}
+
+/* Card hover effects */
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px) scale(1.02);
+}
+
+/* Button active states */
+button:active {
+  transform: scale(0.98);
+}
+
+/* Ensure text doesn't overflow */
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Pin spacer fix for GSAP */
+.pin-spacer {
+  overflow: visible !important;
+}
